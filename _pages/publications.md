@@ -6,15 +6,15 @@ redirect_from:
   - /publications.html
 ---
 
-1. **Abdi, Hossein**, Parsa Ghezelbash, Angelo Cangelosi, and Mingfei Sun. "KPG: Kalman Policy Gradient." *Submitted* to <u>Journal of Machine Learning Research</u> (2026).
+1. **Abdi, Hossein**, Parsa Ghezelbash, Angelo Cangelosi, and Mingfei Sun. "KPG: Kalman Policy Gradient." <u>Journal of Machine Learning Research</u>.
 
-2. **Abdi, Hossein**, Parsa Ghezelbash, Angelo Cangelosi, and Mingfei Sun. "Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons." *submitted* to <u>AAAI (2027)</u>.
+2. **Abdi, Hossein**, Parsa Ghezelbash, Angelo Cangelosi, and Mingfei Sun. "Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons." <u>Transactions on Machine Learning Research</u>.
 
 3. Dash, Satya Prakash, **Hossein Abdi**, Wei Pan, Samuel Kaski, and Mingfei Sun. "Gradient Regularized Natural Gradients." <u>Artificial Intelligence and Statistics</u> (2026).
 
 4. **Abdi, Hossein**, Satya Prakash Dash, Mingfei Sun, and Wei Pan. "Guided Riemannian Optimization (GuRO): Bridging Model Predictive Control and Decision Transformers." 65th <u>IEEE Conference on Decision and Control (CDC 2026)</u>.
 
-5. Nenu, Adrian Mircea, Satya Prakash Dash, Victor M. Yeom-Song, Yingxiao Huo, Beining Zhang, Yihe Zhou, **Hossein Abdi**, Brendan Bennett, Samuel Kaski, and Mingfei Sun. "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning." *Submitted* to <u>Transactions on Machine Learning Research</u>, 2026.
+5. Nenu, Adrian Mircea, Satya Prakash Dash, Victor M. Yeom-Song, Yingxiao Huo, Beining Zhang, Yihe Zhou, **Hossein Abdi**, Brendan Bennett, Samuel Kaski, and Mingfei Sun. "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning." <u>Transactions on Machine Learning Research</u>, 2026.
 
 6. **Abdi, Hossein**, Mingfei Sun, and Wei Pan. "Bayesian Natural Gradient Fine-Tuning of CLIP Models via Kalman Filtering." <u>IEEE International Conference on Data Mining</u> (2025).
 
